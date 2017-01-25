@@ -10,8 +10,10 @@
 
 [Board ](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Board.jpg)
 
-[Milestone1](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Milestone1.jpg)
+[Graph 1](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Milestone1.jpg)
 
-[Milestone2](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Milestone2.jpg)
+[Graph 2](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Milestone2.jpg)
 
-[Milestone3](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Milestone3.jpg)
+[Graph 3](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Milestone3.jpg)
+
+[Issues](ASE_LAB_Assignments/LAB 1/Documentation/Issues.JPG)
