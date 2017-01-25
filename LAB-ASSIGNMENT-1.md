@@ -1,8 +1,9 @@
-Welcome to the ASE_LAB_Assignments.
+**Welcome to the ASE_LAB_Assignments.**
 
-Class id : 86
+**Class id : 86**
 
-Lab Assignment 1 : Creation of Issues and Milestones and UML Class diagram.
+**1.)UML Class diagram for the below scenario: Chat application:A user can create an account and add friends using their mobile number or email id. User can chat with any individual from his friends list, User can also create groups and invite his friends to join the group. In addition to that, media like images, video, location can be shared with friends and group**
+
 
 [Board ](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Board.jpg)
 
