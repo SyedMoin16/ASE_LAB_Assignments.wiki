@@ -22,7 +22,7 @@
 
 **3.)Create Wiki page. Create a wiki page for your lab assignment through Github**
 
-[WIKI Screenshot](ASE_LAB_Assignments/LAB 1/Documentation/Wiki.JPG)
+[WIKI Screenshot](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Wiki.JPG)
 
 
 
