@@ -12,7 +12,7 @@
 
 [Issues](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Issues.JPG)
 
-[Milestones](ASE_LAB_Assignments/LAB 1/Documentation/Milestones.JPG)
+[Milestones](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Milestones.JPG)
 
 [Graph 1](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Milestone1.jpg)
 
