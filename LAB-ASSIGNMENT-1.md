@@ -10,7 +10,7 @@
 
 [Board ](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Board.jpg)
 
-[Issues](ASE_LAB_Assignments/LAB 1/Documentation/Issues.JPG)
+[Issues](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%201/Documentation/Issues.JPG)
 
 [Milestones](ASE_LAB_Assignments/LAB 1/Documentation/Milestones.JPG)
 
