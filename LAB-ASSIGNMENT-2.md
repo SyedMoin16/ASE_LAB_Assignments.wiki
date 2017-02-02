@@ -40,7 +40,7 @@ A) [Registration Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/ma
 ![Registration Validation](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/validation_registration.JPG)
 
 [Password Validation](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/passwordvalidation.JPG)
-!(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/passwordvalidation.JPG)[Password Validation]
+![Password Validation](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/passwordvalidation.JPG)
 
 ***
 
