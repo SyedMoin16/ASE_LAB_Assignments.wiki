@@ -15,29 +15,29 @@ A)[Wireframe-login Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/
 
 
 [Wireframe-Registration Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/registrationpage.jpg)
-!(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/registrationpage.jpg)[Wireframe-Registration Page]
+![Wireframe-Registration Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/registrationpage.jpg)
 
 [Wireframe-Home Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/home.jpg)
-!(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/home.jpg)[Wireframe-Home Page]
+![Wireframe-Home Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/home.jpg)
 
 ***
 
 2Q) Login: Create 2 buttons login, register. On clicking register button, page needs to transition to register page. On clicking login, it navigates to home page.
 
 A)[Login Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/mainlogin.JPG)
-!(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/mainlogin.JPG)[Login Page]
+![Login Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/mainlogin.JPG)
 
 [Login Validation](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/loginvalidation.JPG)
-!(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/loginvalidation.JPG)[Login Validation]
+![Login Validation](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/loginvalidation.JPG)
 
 ***
 3Q)Register: Should have a form to take basic information from the user.
 
 A) [Registration Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/mainregistration.JPG)
-!(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/mainregistration.JPG)[Registration Page]
+![Registration Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/mainregistration.JPG)
 
 [Registration Validation](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/validation_registration.JPG)
-!(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/validation_registration.JPG)[Registration Validation]
+![Registration Validation](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/validation_registration.JPG)
 
 [Password Validation](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/passwordvalidation.JPG)
 !(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/passwordvalidation.JPG)[Password Validation]
@@ -52,8 +52,8 @@ A) [Home Page with Autocompletion Feature](https://github.com/SyedMoin16/ASE_LAB
 
 [Weather feature](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/weather.jpg)
 
-!(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/weather.jpg)
-[Weather Feature]
+![Weather Feature](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/weather.jpg)
+
 
 ***
 
@@ -62,4 +62,4 @@ A) [Home Page with Autocompletion Feature](https://github.com/SyedMoin16/ASE_LAB
 A)
 
  [JS lint Code Check](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/jslint.jpg)
-!(https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/jslint.jpg)[JS lint code check]
+![JS lint code check](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/jslint.jpg)
