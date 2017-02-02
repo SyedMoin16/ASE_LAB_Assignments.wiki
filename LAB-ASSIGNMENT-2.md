@@ -46,10 +46,14 @@ A) [Registration Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/ma
 4Q)Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places.Locationshould autocompletefeaturefor input.
 
 A) [Home Page with Autocompletion Feature](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/Autocomplete.png)
-![https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/Autocomplete.png](Home page with autocompletion)
+
+![https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/Autocomplete.png]
+(Home page with autocompletion)
 
 [Weather feature](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/weather.jpg)
-![https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/weather.jpg](Weather Feature)
+
+![https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/weather.jpg]
+(Weather Feature)
 
 ***
 
