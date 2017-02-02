@@ -55,5 +55,7 @@ A) [Home Page with Autocompletion Feature](https://github.com/SyedMoin16/ASE_LAB
 
 5Q)Code Quality: Check the quality of your code usingJavaScript Code Quality ToolJSLint.
 
-A) [JS lint Code Check](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/jslint.jpg)
+A)
+
+ [JS lint Code Check](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/jslint.jpg)
 ![https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%202/documentation/jslint.jpg](JS lint code check)
