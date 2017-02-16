@@ -31,6 +31,7 @@ Created Text to Speech App in Mobile Device and an Clicker App in Android Wear.
 
 ![Before Entering Text Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%204/Documentation/ttspage.png)
 
+Entered text would be converted into Speech on clicking Text to Speech Button and on clicking Logout button user is taken back to Login Page.
 [After Clicking button](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%204/Documentation/ttspagewithspeech.png)
 
 ![After Clicking button](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%204/Documentation/ttspagewithspeech.png)
@@ -41,6 +42,8 @@ Created Text to Speech App in Mobile Device and an Clicker App in Android Wear.
 
 ![Clicker App on Android Wear Emulator](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%204/Documentation/wear_icon.JPG)
 
+
+User can click the Click button to increment the count and Resrt is used to bring the count to 0.
 [Clicker Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%204/Documentation/Clicker.JPG)
 
 ![Clicker Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%204/Documentation/Clicker.JPG)
