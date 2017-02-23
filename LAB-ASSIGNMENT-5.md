@@ -19,6 +19,8 @@ Answer:
 
 ![Login Page2](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%205/documentation/loginpage2.jpeg)
 
+On Clicking the Image Icon a Popup comes to Choose Image from gallery or Take a Photo from Camera.
+
 [Options](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%205/documentation/options.jpeg)
 
 ![Options](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%205/documentation/options.jpeg)
