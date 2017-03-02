@@ -53,4 +53,14 @@ User can select any of the above based on the button click
 
 ![Game2](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%206/documentation/game2.jpeg)
 
+***
 
+[Clicker App on Android Wear Emulator](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%205/documentation/Screenshot_1487212377.png)
+
+![Clicker App on Android Wear Emulator](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%205/documentation/Screenshot_1487212377.png)
+
+
+User can click the Click button to increment the count and Reset is used to bring the count to 0.
+[Clicker Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%205/documentation/Screenshot_1487212404.png)
+
+![Clicker Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%205/documentation/Screenshot_1487212404.png)
