@@ -20,6 +20,7 @@
 
 ![Login Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/login.png)
 
+**Search results are based on Google Knowledge search API and Sentiment Analysis is done for the result description**
 [Main Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/main%20page.png)
 
 ![Main Page](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/main%20page.png)
@@ -31,3 +32,7 @@
 [Code using Node](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/appjs.JPG)
 
 ![Code using Node](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/appjs.JPG)
+
+[Connecting to Node in cmd prompt](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/cmd.png)
+
+![Connecting to Node in cmd prompt](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/cmd.png)
