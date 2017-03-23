@@ -33,6 +33,6 @@
 
 ![Code using Node](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/appjs.JPG)
 
-[Connecting to Node in cmd prompt](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/cmd.png)
+[Connecting to Webservice in cmd prompt](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/cmd.png)
 
-![Connecting to Node in cmd prompt](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/cmd.png)
+![Connecting to Webservice in cmd prompt](https://github.com/SyedMoin16/ASE_LAB_Assignments/blob/master/LAB%209/documentation/cmd.png)
